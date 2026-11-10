@@ -1,0 +1,4 @@
+# TIME          GAMMA
+# hour minute   red    green  blue
+   0    0       1.0    1.0    1.0
+  23   59       20.0   20.0   20.0

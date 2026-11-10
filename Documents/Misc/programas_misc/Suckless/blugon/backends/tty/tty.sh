@@ -1,0 +1,18 @@
+#!/bin/sh
+
+printf "\033]P${1}"
+printf "\033]P${2}"
+printf "\033]P${3}"
+printf "\033]P${4}"
+printf "\033]P${5}"
+printf "\033]P${6}"
+printf "\033]P${7}"
+printf "\033]P${8}"
+printf "\033]P${9}"
+printf "\033]P${10}"
+printf "\033]P${11}"
+printf "\033]P${12}"
+printf "\033]P${13}"
+printf "\033]P${14}"
+printf "\033]P${15}"
+printf "\033]P${16}"
