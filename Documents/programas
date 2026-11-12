@@ -19,7 +19,7 @@ Programas e utilidades:
   - imagemagick: Transformador de imaxes mediante terminal
   - haruna: Reprodutor de video
   - strawberry: Reprodutor de audio
-  - ncspot: Reprodutor de spotify
+  - (R) ncspot: Reprodutor de spotify
   - cronie: Xestor de cron jobs
   - krita: KDE image editor
   - networkmanager-dmenu: NetworkManager en dmenu

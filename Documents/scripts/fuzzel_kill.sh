@@ -23,7 +23,7 @@ if [ -n "$process" ]; then
 #        --inner-pad=5 )
 
     #if [ "$confirm" = "Yes" ]; then
-        # Force kill process #idgaf fuck you discord
+        # Force kill process because otherwise stubborn apps like discord dont shut the fuck up
         killall -9 "$process" 2>/dev/null || true
     #fi
 
