@@ -31,6 +31,8 @@ Programas e utilidades:
   - pcsx2: Emulador de PS2
   - bat: Clon de cat con resalto de sintaxe
   - Trenchbroom: Editor de mapas de quake
+  - wine: Emulador de windows
+    - wine-gecko: Remprazador Windows Explorer para Wine
   - python-pip: Administrador de paquetes de python
   - yt-dlp: Descargador de videos de Youtube (etc.)
   - LibreOffice: Software múltiple de ofimática
@@ -54,6 +56,7 @@ Programas e utilidades:
     - DEP: edk2-ovmf
   - magic-wormhole: Para enviar arquivos encriptados
   - qpwgraph: Conectar varios outputs de audio a aplicacións (PipeWire)
+  - festival, festival-us: Sintetizador de fala
 
 Scripts:
   - programas.sh: Devolve un cat deste arquivo por pantalla
